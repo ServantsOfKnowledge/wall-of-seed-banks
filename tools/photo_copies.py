@@ -47,8 +47,9 @@ def info(reply):
 
 
 def main(path):
-    key = os.path.basename(path).rsplit('.', 1)[0]
-    files = sorted({a['photo'] for a in json.load(open(path))[key] if a.get('photo')})
+    data = json.load(open(path))
+    key = next(k for k, v in data.items() if isinstance(v, list) and k not in ('fields', 'days'))  # file stem and key differ in some walls
+    files = sorted({a['photo'] for a in data[key] if a.get('photo')})
     try:
         before = json.load(open(LIST))
     except Exception:

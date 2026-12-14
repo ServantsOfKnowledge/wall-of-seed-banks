@@ -86,8 +86,9 @@ def sources(a):
 
 
 def main(path):
-    key = os.path.basename(path).rsplit('.', 1)[0]
-    places = json.load(open(path))[key]
+    data = json.load(open(path))
+    key = next(k for k, v in data.items() if isinstance(v, list) and k not in ('fields', 'days'))  # file stem and key differ in some walls
+    places = data[key]
     os.makedirs('assets/logos', exist_ok=True)
     try:
         before = json.load(open('data/logos.json'))

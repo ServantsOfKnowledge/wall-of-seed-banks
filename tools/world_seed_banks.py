@@ -121,7 +121,7 @@ def main(out):
     every = list(classes)
     for i in range(0, len(every), 40):
         fetch(every[i:i + 40], classes, seen, borrow=True)
-    assert len(seen) > 100, f'only {len(seen)} places: refusing to overwrite'
+    assert len(seen) > 40, f'only {len(seen)} places: refusing to overwrite'  # Wikidata had 64 on 2026-12-14
     json.dump({'source': 'Wikidata (CC0)', 'retrieved': date.today().isoformat(), 'count': len(seen), 'fields': ['name', 'lat', 'lon', 'country', 'wikidata', 'kind'],
                'banks': sorted(seen.values())}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(len(seen), 'places from', len(classes), 'classes')
