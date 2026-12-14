@@ -1,1 +1,122 @@
-{}
+{
+"arche-noah": {
+"from": "https://www.arche-noah.at/storage/img/22/cd/asset-3c589a6962609935ddb1.png",
+"src": "assets/logos/arche-noah.png"
+},
+"cenargen": {
+"from": "https://www.embrapa.br/documents/10180/144628917/favicon/ed3bd178-72f6-d800-a7ae-b22e7a20bf49",
+"src": "assets/logos/cenargen.ico"
+},
+"cepact": {
+"from": "https://icons.duckduckgo.com/ip3/lrd.spc.int.ico",
+"src": "assets/logos/cepact.ico"
+},
+"cgn": {
+"from": "https://www.wur.nl/wurds/favicon/WUR_favicon_180x180px_2025.png",
+"src": "assets/logos/cgn.png"
+},
+"cimmyt": {
+"from": "https://www.cimmyt.org/content/themes/cimmyt/favicons/apple-icon-180x180.png",
+"src": "assets/logos/cimmyt.png"
+},
+"cip": {
+"from": "https://cipotato.org/wp-content/uploads/2017/02/cropped-ICONO_CIP-Copy-180x180.jpg",
+"src": "assets/logos/cip.jpg"
+},
+"dds": {
+"from": "https://icons.duckduckgo.com/ip3/ddsindia.com.ico",
+"src": "assets/logos/dds.ico"
+},
+"dsmz": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/DSMZ-Logo-DE.jpg/330px-DSMZ-Logo-DE.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/dsmz.jpg"
+},
+"ebi": {
+"from": "https://ebi.gov.et/wp-content/uploads/2025/07/cropped-android-chrome-512x512-1-180x180.png",
+"src": "assets/logos/ebi.png"
+},
+"frozen-ark": {
+"from": "https://images.squarespace-cdn.com/content/v1/5f100cc2d223ce3de0ab1aa5/1601974983787-0T1XETIE0PZAG41GLY2B/favicon.ico?format=100w",
+"src": "assets/logos/frozen-ark.jpg"
+},
+"frozen-zoo": {
+"from": "https://science.sandiegozoo.org/sites/default/files/favicon_1.ico",
+"src": "assets/logos/frozen-zoo.ico"
+},
+"icarda": {
+"from": "https://icarda.org/themes/custom/icarda_bs5/images/touch-icon-iphone-retina.png",
+"src": "assets/logos/icarda.png"
+},
+"icrisat": {
+"from": "https://www.icrisat.org/favicon.ico",
+"src": "assets/logos/icrisat.ico"
+},
+"iita": {
+"from": "https://iita.org/wp-content/uploads/2025/02/Fav-icon.png",
+"src": "assets/logos/iita.png"
+},
+"ipk": {
+"from": "https://www.ipk-gatersleben.de/typo3conf/ext/ipk_gatersleben/Resources/Public/Icons/favicon.ico",
+"src": "assets/logos/ipk.ico"
+},
+"irri": {
+"from": "https://www.irri.org/sites/default/files/irri-logo-padded.svg",
+"src": "assets/logos/irri.svg"
+},
+"kokopelli": {
+"from": "https://kokopelli-semences.fr/build/shop/img/favicon/apple-touch-icon.png",
+"src": "assets/logos/kokopelli.png"
+},
+"msb": {
+"from": "https://icons.duckduckgo.com/ip3/www.kew.org.ico",
+"src": "assets/logos/msb.png"
+},
+"naro": {
+"from": "https://www.gene.affrc.go.jp/favicon.ico",
+"src": "assets/logos/naro.ico"
+},
+"navdanya": {
+"from": "https://navdanya.org/wp-content/uploads/2026/03/cropped-navdanya-logo-icon-1-180x180.jpg",
+"src": "assets/logos/navdanya.jpg"
+},
+"nordgen": {
+"from": "https://www.nordgen.org/favicon/apple-touch-icon.png",
+"src": "assets/logos/nordgen.png"
+},
+"plantbank": {
+"from": "https://www.botanicgardens.org.au/themes/custom/rbg/bgnsw-favicon.png",
+"src": "assets/logos/plantbank.png"
+},
+"potato-park": {
+"from": "https://parquedelapapa.org/wp-content/uploads/2017/07/cropped-Logo-pdp-2025-180x180.png",
+"src": "assets/logos/potato-park.png"
+},
+"psr": {
+"from": "https://www.prospecierara.ch/apple-touch-icon.png",
+"src": "assets/logos/psr.png"
+},
+"sse": {
+"from": "https://seedsavers.org/wp-content/themes/seedsavers/assets/images/apple-touch-icon.png?v=2",
+"src": "assets/logos/sse.png"
+},
+"svalbard": {
+"from": "https://nettsteder.regjeringen.no/wp-content/uploads/sites/539/2023/06/cropped-cropped-SeedVault_logo_90x90_eng_-180x180.png",
+"src": "assets/logos/svalbard.png"
+},
+"ubinig": {
+"from": "https://icons.duckduckgo.com/ip3/ubinig.org.ico",
+"src": "assets/logos/ubinig.ico"
+},
+"ukbiobank": {
+"from": "https://icons.duckduckgo.com/ip3/www.ukbiobank.ac.uk.ico",
+"src": "assets/logos/ukbiobank.ico"
+},
+"vir": {
+"from": "https://www.vir.nw.ru/wp-content/uploads/2017/11/favicon.ico",
+"src": "assets/logos/vir.ico"
+},
+"westerdijk": {
+"from": "https://icons.duckduckgo.com/ip3/wi.knaw.nl.ico",
+"src": "assets/logos/westerdijk.ico"
+}
+}
