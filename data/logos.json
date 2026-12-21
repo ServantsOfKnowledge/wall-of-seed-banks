@@ -1,14 +1,18 @@
 {
+"agg": {
+"from": "https://icons.duckduckgo.com/ip3/www.seedpartnership.org.au.ico",
+"src": "assets/logos/agg.png"
+},
 "arche-noah": {
 "from": "https://www.arche-noah.at/storage/img/22/cd/asset-3c589a6962609935ddb1.png",
 "src": "assets/logos/arche-noah.png"
 },
 "cenargen": {
-"from": "https://www.embrapa.br/documents/10180/144628917/favicon/ed3bd178-72f6-d800-a7ae-b22e7a20bf49",
+"from": "https://icons.duckduckgo.com/ip3/www.embrapa.br.ico",
 "src": "assets/logos/cenargen.ico"
 },
 "cepact": {
-"from": "https://icons.duckduckgo.com/ip3/lrd.spc.int.ico",
+"from": "https://lrd.spc.int/themes/custom/kyanite/favicon.ico",
 "src": "assets/logos/cepact.ico"
 },
 "cgn": {
@@ -95,6 +99,10 @@
 "from": "https://www.prospecierara.ch/apple-touch-icon.png",
 "src": "assets/logos/psr.png"
 },
+"sahaja": {
+"from": "https://www.sahajasamrudha.org/wp-content/uploads/2024/05/cropped-sahaja-favicon-180x180.png",
+"src": "assets/logos/sahaja.png"
+},
 "sse": {
 "from": "https://seedsavers.org/wp-content/themes/seedsavers/assets/images/apple-touch-icon.png?v=2",
 "src": "assets/logos/sse.png"
@@ -104,7 +112,7 @@
 "src": "assets/logos/svalbard.png"
 },
 "ubinig": {
-"from": "https://icons.duckduckgo.com/ip3/ubinig.org.ico",
+"from": "https://ubinig.org/favicon.ico",
 "src": "assets/logos/ubinig.ico"
 },
 "ukbiobank": {
