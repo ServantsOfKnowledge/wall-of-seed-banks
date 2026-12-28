@@ -47,6 +47,10 @@
 "from": "https://science.sandiegozoo.org/sites/default/files/favicon_1.ico",
 "src": "assets/logos/frozen-zoo.ico"
 },
+"hsl": {
+"from": "https://icons.duckduckgo.com/ip3/www.gardenorganic.org.uk.ico",
+"src": "assets/logos/hsl.ico"
+},
 "icarda": {
 "from": "https://icarda.org/themes/custom/icarda_bs5/images/touch-icon-iphone-retina.png",
 "src": "assets/logos/icarda.png"
